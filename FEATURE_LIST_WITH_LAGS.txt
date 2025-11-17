@@ -1,0 +1,117 @@
+================================================================================
+ПОЛНЫЙ СПИСОК ПРИЗНАКОВ (С ЛАГАМИ) ДЛЯ МОДЕЛИ
+================================================================================
+
+Всего признаков: 79
+
+--------------------------------------------------------------------------------
+ЛАГОВЫЕ ПРИЗНАКИ (13) - КРИТИЧНО!
+--------------------------------------------------------------------------------
+  crime_count_ema_4
+  crime_count_lag_1
+  crime_count_lag_2
+  crime_count_lag_4
+  crime_count_lag_8
+  crime_count_rolling_mean_1
+  crime_count_rolling_mean_2
+  crime_count_rolling_mean_4
+  crime_count_rolling_mean_8
+  crime_count_rolling_std_1
+  crime_count_rolling_std_2
+  crime_count_rolling_std_4
+  crime_count_rolling_std_8
+
+--------------------------------------------------------------------------------
+ВРЕМЕННЫЕ ПРИЗНАКИ (16)
+--------------------------------------------------------------------------------
+  year
+  month_x
+  week_of_year
+  quarter
+  month_sin
+  month_cos
+  week_sin
+  week_cos
+  month_y
+  day_of_year
+  precipitation_monthly
+  precipitation_weekly
+  season
+  season_sin
+  season_cos
+
+--------------------------------------------------------------------------------
+POI ПРИЗНАКИ (34)
+--------------------------------------------------------------------------------
+  poi_bars_nightclubs_count
+  poi_restaurants_cafes_count
+  poi_fast_food_count
+  poi_transport_stations_count
+  poi_banks_atm_count
+  poi_shopping_malls_count
+  poi_supermarkets_count
+  poi_entertainment_count
+  poi_hotels_count
+  poi_schools_count
+  poi_other_count
+  poi_bars_nightclubs_dist_1
+  poi_bars_nightclubs_dist_2
+  poi_bars_nightclubs_dist_3
+  poi_transport_stations_dist_1
+  poi_transport_stations_dist_2
+  poi_transport_stations_dist_3
+  poi_banks_atm_dist_1
+  poi_banks_atm_dist_2
+  poi_banks_atm_dist_3
+  poi_entertainment_dist_1
+  poi_entertainment_dist_2
+  poi_entertainment_dist_3
+  poi_bars_nightclubs_weighted
+  poi_restaurants_cafes_weighted
+  poi_fast_food_weighted
+  poi_transport_stations_weighted
+  poi_banks_atm_weighted
+  poi_shopping_malls_weighted
+  poi_supermarkets_weighted
+  poi_entertainment_weighted
+  poi_hotels_weighted
+  poi_schools_weighted
+  poi_other_weighted
+
+--------------------------------------------------------------------------------
+ПОГОДНЫЕ ПРИЗНАКИ (7)
+--------------------------------------------------------------------------------
+  temp_mean
+  temp_range
+  precipitation_monthly
+  precipitation_weekly
+  has_snow
+  wind_speed_mean
+  comfort_index
+
+--------------------------------------------------------------------------------
+ТИПЫ ПРЕСТУПЛЕНИЙ (23)
+--------------------------------------------------------------------------------
+  crime_кража
+  crime_нанесение_телесных_повреждений
+  crime_нарушение_тишины
+  crime_открытое_хищение
+  crime_повреждение_имущества
+  crime_приставание_в_общественных_местах
+  crime_распитие_спиртных_напитков_в_общественном_месте
+  crime_убийство
+  crime_угон
+  crime_хулиганства
+  crime_count_lag_1
+  crime_count_rolling_mean_1
+  crime_count_rolling_std_1
+  crime_count_lag_2
+  crime_count_rolling_mean_2
+  crime_count_rolling_std_2
+  crime_count_lag_4
+  crime_count_rolling_mean_4
+  crime_count_rolling_std_4
+  crime_count_lag_8
+  crime_count_rolling_mean_8
+  crime_count_rolling_std_8
+  crime_count_ema_4

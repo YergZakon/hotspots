@@ -1,0 +1,1581 @@
+{
+  "forecast_date": "2025-11-15T11:41:20.131433",
+  "target_week": "2025-11-15T00:00:00",
+  "predictions": [
+    {
+      "rank": 1,
+      "cell_id": "64.51081081081081_0.0",
+      "lat": 0.0,
+      "lon": 0.0,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "cell_id": "71.46486486486486_51.11571428571429",
+      "lat": 51.11571428571429,
+      "lon": 71.46486486486486,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "cell_id": "71.46486486486486_51.17142857142857",
+      "lat": 51.17142857142857,
+      "lon": 71.46486486486486,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "cell_id": "71.46486486486486_51.167142857142856",
+      "lat": 51.167142857142856,
+      "lon": 71.46486486486486,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "cell_id": "71.46486486486486_51.16285714285714",
+      "lat": 51.16285714285714,
+      "lon": 71.46486486486486,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "cell_id": "71.46486486486486_51.158571428571435",
+      "lat": 51.158571428571435,
+      "lon": 71.46486486486486,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "cell_id": "71.46486486486486_51.15428571428572",
+      "lat": 51.15428571428572,
+      "lon": 71.46486486486486,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "cell_id": "71.46486486486486_51.150000000000006",
+      "lat": 51.150000000000006,
+      "lon": 71.46486486486486,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "cell_id": "71.46486486486486_51.14571428571429",
+      "lat": 51.14571428571429,
+      "lon": 71.46486486486486,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "cell_id": "71.46486486486486_51.14142857142858",
+      "lat": 51.14142857142858,
+      "lon": 71.46486486486486,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "cell_id": "71.46486486486486_51.13714285714286",
+      "lat": 51.13714285714286,
+      "lon": 71.46486486486486,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "cell_id": "71.46486486486486_51.13285714285715",
+      "lat": 51.13285714285715,
+      "lon": 71.46486486486486,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "cell_id": "71.46486486486486_51.12857142857143",
+      "lat": 51.12857142857143,
+      "lon": 71.46486486486486,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "cell_id": "71.46486486486486_51.12428571428572",
+      "lat": 51.12428571428572,
+      "lon": 71.46486486486486,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "cell_id": "71.46486486486486_51.120000000000005",
+      "lat": 51.120000000000005,
+      "lon": 71.46486486486486,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "cell_id": "71.46486486486486_51.08571428571429",
+      "lat": 51.08571428571429,
+      "lon": 71.46486486486486,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "cell_id": "71.46216216216217_51.150000000000006",
+      "lat": 51.150000000000006,
+      "lon": 71.46216216216217,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "cell_id": "71.46486486486486_51.02571428571429",
+      "lat": 51.02571428571429,
+      "lon": 71.46486486486486,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "cell_id": "71.46216216216217_51.25714285714286",
+      "lat": 51.25714285714286,
+      "lon": 71.46216216216217,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "cell_id": "71.46216216216217_51.22714285714286",
+      "lat": 51.22714285714286,
+      "lon": 71.46216216216217,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "cell_id": "71.46216216216217_51.19714285714286",
+      "lat": 51.19714285714286,
+      "lon": 71.46216216216217,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "cell_id": "71.46216216216217_51.19285714285714",
+      "lat": 51.19285714285714,
+      "lon": 71.46216216216217,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "cell_id": "71.46216216216217_51.18857142857143",
+      "lat": 51.18857142857143,
+      "lon": 71.46216216216217,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "cell_id": "71.46216216216217_51.184285714285714",
+      "lat": 51.184285714285714,
+      "lon": 71.46216216216217,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "cell_id": "71.46216216216217_51.18",
+      "lat": 51.18,
+      "lon": 71.46216216216217,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "cell_id": "71.46216216216217_51.175714285714285",
+      "lat": 51.175714285714285,
+      "lon": 71.46216216216217,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "cell_id": "71.46216216216217_51.17142857142857",
+      "lat": 51.17142857142857,
+      "lon": 71.46216216216217,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "cell_id": "71.46216216216217_51.167142857142856",
+      "lat": 51.167142857142856,
+      "lon": 71.46216216216217,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "cell_id": "71.46216216216217_51.16285714285714",
+      "lat": 51.16285714285714,
+      "lon": 71.46216216216217,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "cell_id": "71.46216216216217_51.158571428571435",
+      "lat": 51.158571428571435,
+      "lon": 71.46216216216217,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 31,
+      "cell_id": "71.46486486486486_51.175714285714285",
+      "lat": 51.175714285714285,
+      "lon": 71.46486486486486,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 32,
+      "cell_id": "71.46486486486486_51.18",
+      "lat": 51.18,
+      "lon": 71.46486486486486,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 33,
+      "cell_id": "71.46486486486486_51.18857142857143",
+      "lat": 51.18857142857143,
+      "lon": 71.46486486486486,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "cell_id": "71.46486486486486_51.19285714285714",
+      "lat": 51.19285714285714,
+      "lon": 71.46486486486486,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "rank": 35,
+      "cell_id": "71.47027027027028_51.004285714285714",
+      "lat": 51.004285714285714,
+      "lon": 71.47027027027028,
+      "predicted_crimes": 0.0,
+      "risk_level": "⚪ ОЧЕНЬ НИЗКИЙ",
+      "reasons": [
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.8,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'entertainment dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.84,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'bars nightclubs dist 2' снижает риск",
+          "impact": 0.005,
+          "value": 87.78,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'transport stations dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.79,
+          "direction": "down"
+        },
+        {
+          "emoji": "📍",
+          "message": "Близость к 'banks atm dist 3' снижает риск",
+          "impact": 0.004,
+          "value": 87.81,
+          "direction": "down"
+        }
+      ]
+    }
+  ]
+}

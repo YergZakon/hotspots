@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_1f14da4d66f20786f9a84c86c0b5e300 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_1f14da4d66f20786f9a84c86c0b5e300" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_1f14da4d66f20786f9a84c86c0b5e300 = L.map(
+                "map_1f14da4d66f20786f9a84c86c0b5e300",
+                {
+                    center: [51.1605, 71.4704],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_df69df5937ec70fa7623a06dfd163158 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_df69df5937ec70fa7623a06dfd163158.addTo(map_1f14da4d66f20786f9a84c86c0b5e300);
+        
+    
+            var circle_a798b12c8fc0cb2e26ae3353d7f38992 = L.circle(
+                [51.1605, 71.4704],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 300, "stroke": true, "weight": 3}
+            ).addTo(map_1f14da4d66f20786f9a84c86c0b5e300);
+        
+    
+        var popup_efcf97216faa5356a4a9ae2484c45c8d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a3f36d4097779af3b246a4132415016a = $(`<div id="html_a3f36d4097779af3b246a4132415016a" style="width: 100.0%; height: 100.0%;">Центр Астаны</div>`)[0];
+                popup_efcf97216faa5356a4a9ae2484c45c8d.setContent(html_a3f36d4097779af3b246a4132415016a);
+            
+        
+
+        circle_a798b12c8fc0cb2e26ae3353d7f38992.bindPopup(popup_efcf97216faa5356a4a9ae2484c45c8d)
+        ;
+
+        
+    
+    
+            var circle_82029285af21d7f9f552b38192f68a42 = L.circle(
+                [51.1891, 71.2243],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 300, "stroke": true, "weight": 3}
+            ).addTo(map_1f14da4d66f20786f9a84c86c0b5e300);
+        
+    
+        var popup_bf0f96d873733fe18289ae328e8996a6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bb02a4761ccde6a8ba1604b7a75bd1c2 = $(`<div id="html_bb02a4761ccde6a8ba1604b7a75bd1c2" style="width: 100.0%; height: 100.0%;">Тест 1</div>`)[0];
+                popup_bf0f96d873733fe18289ae328e8996a6.setContent(html_bb02a4761ccde6a8ba1604b7a75bd1c2);
+            
+        
+
+        circle_82029285af21d7f9f552b38192f68a42.bindPopup(popup_bf0f96d873733fe18289ae328e8996a6)
+        ;
+
+        
+    
+    
+            var circle_0e0cf86cd0d2b2cd2951fe6f2f0f008e = L.circle(
+                [51.2357, 71.1892],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 300, "stroke": true, "weight": 3}
+            ).addTo(map_1f14da4d66f20786f9a84c86c0b5e300);
+        
+    
+        var popup_b95ce1cb8e6d4a4910751b6c509348ef = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_11931dbf92ed838d38cc00a44dd37c4a = $(`<div id="html_11931dbf92ed838d38cc00a44dd37c4a" style="width: 100.0%; height: 100.0%;">Тест 2</div>`)[0];
+                popup_b95ce1cb8e6d4a4910751b6c509348ef.setContent(html_11931dbf92ed838d38cc00a44dd37c4a);
+            
+        
+
+        circle_0e0cf86cd0d2b2cd2951fe6f2f0f008e.bindPopup(popup_b95ce1cb8e6d4a4910751b6c509348ef)
+        ;
+
+        
+    
+</script>
+</html>

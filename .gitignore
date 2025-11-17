@@ -1,0 +1,53 @@
+# Large data files
+*.csv
+*.pkl
+*.h5
+*.hdf5
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Streamlit
+.streamlit/
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# PNG/Images (visualization outputs can be regenerated)
+*.png
+
+# Keep only essential files, exclude large datasets
+FINAL_train_with_lags.csv
+X_*.csv
+y_*.csv
+
+# Windows reserved names
+nul
+NUL

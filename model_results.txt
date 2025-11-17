@@ -1,0 +1,49 @@
+================================================================================
+РЕЗУЛЬТАТЫ ОБУЧЕНИЯ BASELINE RANDOM FOREST
+================================================================================
+
+model: Random Forest Baseline
+timestamp: 2025-11-14 18:52:39
+train_size: 1069965
+test_size: 10075
+n_features: 79
+test_rmse: 0.023412134491463732
+test_mae: 0.001807625360449876
+test_r2: 0.9685260475593035
+test_pai_10: 10.0
+test_pai_20: 5.0
+test_pai_30: 3.3333333333333335
+
+Model Configuration:
+  n_estimators: 100
+  max_depth: 15
+  min_samples_split: 50
+  min_samples_leaf: 20
+  max_features: sqrt
+  random_state: 42
+  n_jobs: -1
+  verbose: 1
+
+--------------------------------------------------------------------------------
+Top 20 Feature Importance:
+--------------------------------------------------------------------------------
+poi_banks_atm_dist_2                    : 0.111314
+poi_entertainment_dist_2                : 0.097422
+poi_bars_nightclubs_dist_2              : 0.078965
+poi_entertainment_dist_1                : 0.070406
+poi_transport_stations_dist_3           : 0.065970
+crime_нарушение_тишины                  : 0.061697
+poi_bars_nightclubs_dist_1              : 0.057430
+poi_banks_atm_dist_1                    : 0.057083
+crime_кража                             : 0.051196
+poi_banks_atm_dist_3                    : 0.050387
+crime_распитие_спиртных_напитков_в_общественном_месте: 0.050241
+poi_transport_stations_dist_1           : 0.042852
+poi_bars_nightclubs_dist_3              : 0.041893
+poi_transport_stations_dist_2           : 0.033348
+poi_entertainment_dist_3                : 0.028623
+crime_count_rolling_mean_8              : 0.015010
+crime_count_ema_4                       : 0.014392
+crime_count_rolling_mean_4              : 0.012223
+crime_count_rolling_std_8               : 0.008588
+crime_хулиганства                       : 0.007777
